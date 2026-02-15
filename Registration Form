@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Course Registration Form </h1>
+    <form action ="http://127.0.0.1:8000/firstapp/">
+        <fieldset>
+            <legend> Personal Details </legend>
+            <table> 
+                <tr><td><lable>First Name</lable></td><td><input type ="text"  name = "FN" placeholder="Ex: Telugu" size="15" maxlength="10"></td></tr>
+                 <tr><td><lable>Last Name</lable></td><td><input type ="text"  name = "LN" placeholder="Ex: Mahendra" size="15" maxlength="10"></td></tr>
+                 <tr><td><lable>E-Mail</lable></td><td><input type ="E-Mail" name = "E-Mail" placeholder="Ex: Mahi@gmail.com" size="15" maxlength="10"></td></tr>
+                 <tr><td><lable>PassWord</lable></td><td> <input type=" password" name = " PassWord" placeholder="Ex: ganaga@123" size="15" maxlength="20"</td></tr>
+                 <tr><td><lable>Confirm Password</lable></td><td><input type="password" name="password" placeholder="Ex: ganga@123" size="15" maxlength="20"</td></tr>                
+                  <tr><td><lable>Date of Birth </lable></td><td><input type ="date" name = "dob"</td></tr>
+                  <tr><td><lable>Gender</lable></td><td><input type ="radio" name = "gender" value="M">Male<input type="radio" name= " gender" value="F">Female</td></tr>
+                <tr><td><label>Select Country</label></td><td><select Name="country">
+                   <option value="India">india</option>
+                   <option value="America">America</option>
+                   <option value="Rashya">Rashya</option>
+                   <option value="usa"> USA</option>
+             </select></td></tr>
+             <tr><td><lable>Upload Picture</lable></td><td><input type="file" name ="pic"</td></tr>
+             <tr><td><input type="Reset" </td></tr>
+            </table>
+        </fieldset>
+    <fieldset> 
+        <legend> Course Details</legend>
+        <lable> select course </lable>
+        <select Name ="Course">
+            <option value="JFS"> Java FullStack Course </option>
+            <optin value="PFS"> Python FullStack Course</optin>
+            <optin Value="CJ"> Core Java</optin>
+            <option Value="PDS"> Python For Data Science</option>
+        </select>
+        <br>
+        <lable> Delivery Mode</lable>
+        <input type="checkbox" name =" Mode1" value="on" > Online
+        <input type="checkbox" name="Mode2" value="off">Offline
+        <lable> Comments</lable><br>
+        <textarea rows="5" cols="40"></textarea>
+            </fieldset>
+            <br>
+        <!-- <img src="submit.jpeg" alt= " Mahi" width="75" height="75" type="input"> -->
+         <tr><td><input type="submit"></td></tr>
+     </form>
+    
+</body>
+</html>
